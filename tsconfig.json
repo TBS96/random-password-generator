@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    // Compile to browser-friendly JS
+    "target": "ES6",
+    "module": "none",
+
+    // Browser APIs like document, window, etc.
+    "lib": ["DOM", "ES2015"],
+
+    // TS input/output
+    "rootDir": "./js",
+    "outDir": "./js",
+
+    // Type checking
+    "strict": true,
+    "skipLibCheck": true,
+
+    // No extra files
+    "sourceMap": false,
+    "declaration": false,
+    "declarationMap": false
+  },
+  "include": ["js/**/*.ts"],
+  "exclude": []
+}
